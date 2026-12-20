@@ -35,3 +35,15 @@ git checkout master
 git merge feature-branch --no-ff -m "Merged feature-branch into master"
 git log --oneline --graph --all
 git push origin master
+
+program 7
+mkdir p7
+cd p7
+git init
+echo "Hello Git Tag" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git tag v1.0
+git tag
+git log --oneline --decorate
+git show v1.0
