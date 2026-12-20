@@ -136,3 +136,5 @@ echo "Third commit" >> file1.txt
 git add .
 GIT_AUTHOR_DATE="2024-11-20T14:00:00" GIT_COMMITTER_DATE="2024-11-20T14:00:00" git commit -m "Final Third commit"
 
+
+git log --author="amit667" --since="2024-01-01" --until="2024-12-31"
