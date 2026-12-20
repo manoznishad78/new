@@ -64,3 +64,30 @@ git checkout main
 git pull origin main
 cat text.txt
 git log --oneline
+
+program 8 
+mkdir p8
+cd p8
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+
+echo "Initial file" > file.txt
+git add .
+git commit -m "Initial commit"
+
+git checkout -b source-branch
+
+echo "Commit 1 from source" >> file.txt
+git add .
+git commit -m "Source Commit 1"
+
+echo "Commit 2 from source" >> file.txt
+git add .
+git commit -m "Source Commit 2"
+
+echo "Commit 3 from source" >> file.txt
+git add .
+git commit -m "Source Commit 3"
+
+git log --oneline
