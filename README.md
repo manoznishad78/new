@@ -117,3 +117,22 @@ git show a1b2c3d
 
 git log -n 1 a1b2c3d
 
+program 10
+mkdir p10
+cd p10
+git init
+git config user.name "amit667"
+git config user.email "amit667@gmail.com"
+
+echo "Initial commit" > file1.txt
+git add .
+GIT_AUTHOR_DATE="2024-02-10T10:00:00" GIT_COMMITTER_DATE="2024-02-10T10:00:00" git commit -m "Added first commit"
+
+echo "Second commit" >> file1.txt
+git add .
+GIT_AUTHOR_DATE="2024-06-15T11:30:00" GIT_COMMITTER_DATE="2024-06-15T11:30:00" git commit -m "Update Second commit"
+
+echo "Third commit" >> file1.txt
+git add .
+GIT_AUTHOR_DATE="2024-11-20T14:00:00" GIT_COMMITTER_DATE="2024-11-20T14:00:00" git commit -m "Final Third commit"
+
