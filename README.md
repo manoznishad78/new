@@ -1,3 +1,4 @@
+program 5
 mkdir p5
 cd p5
 git --version
