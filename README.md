@@ -47,3 +47,19 @@ git tag v1.0
 git tag
 git log --oneline --decorate
 git show v1.0
+
+program 6
+cd ~
+mkdir p6
+cd p6
+git init -b main
+echo "Hello git pull program" > text.txt
+git add .
+git commit -m "first commit"
+git remote add origin https://github.com/manoznishad78/Program6.git
+git remote -v
+git push -u origin main
+git checkout main
+git pull origin main
+cat text.txt
+git log --oneline
