@@ -91,3 +91,29 @@ git add .
 git commit -m "Source Commit 3"
 
 git log --oneline
+
+program 9
+mkdir Program9
+cd Program9
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+
+echo "Hello Git" > file1.txt
+git add .
+git commit -m "First commit: Added file1.txt"
+
+echo "Learning Git History" >> file1.txt
+git add .
+git commit -m "Second commit: Updated file1.txt"
+git log --oneline
+
+->output
+a1b2c3d (HEAD -> master) Second commit: Updated file1.txt
+e4f5g6h First commit: Added file1.txt
+
+again
+git show a1b2c3d
+
+git log -n 1 a1b2c3d
+
