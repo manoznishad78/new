@@ -1,1 +1,37 @@
-# new
+mkdir p5
+cd p5
+git --version
+git init
+git config user.name "manoznishad78"
+git config user.email "manoznishad78@gmail.com"
+echo "This is master branch" > file1.txt
+git add .
+git commit -m "Initial commit on master"
+cd ..
+git init --bare remote.git
+cd p5
+git remote add origin ../remote.git
+git push -u origin master
+cd ..
+git clone remote.git p5-other
+cd p5-other
+git config user.name "Other User"
+git config user.email "amitnishad5690@gmail.com"
+echo "Remote change by other user" > remote.txt
+git add .
+git commit -m "Remote update"
+git push origin master
+cd ../p5
+echo "Local change" > local.txt
+git add .
+git commit -m "Local update"
+git fetch origin
+git rebase origin/master
+git checkout -b feature-branch
+echo "Feature work" > feature.txt
+git add .
+git commit -m "Added feature"
+git checkout master
+git merge feature-branch --no-ff -m "Merged feature-branch into master"
+git log --oneline --graph --all
+git push origin master
